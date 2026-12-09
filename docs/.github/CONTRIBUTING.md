@@ -1,0 +1,1 @@
+Rules for docs (base).
